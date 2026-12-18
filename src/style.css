@@ -17,3 +17,9 @@
 .writing-editor .write-row.chosen{outline:1px solid #38765c}
 .preview .write-row.chosen{outline:none}
 @media print{.writing-editor .write-row.chosen{outline:none}.writing-editor .press-page.writing{height:966px}}
+
+.typography-panel .write-settings{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px;gap:12px}
+.typography-panel .write-settings label{min-width:0}
+.typography-panel .write-settings .image-slot{grid-column:1/-1}
+.slot-status{display:none}
+.editor:has(.press-region[data-overflow=true]) .slot-status{display:block;padding:7px 14px;background:#fff1d6;color:#754500;font-size:12px}

@@ -1,0 +1,29 @@
+.edition-stack{position:relative}
+.edition-sheet{width:calc(620px * var(--scale));height:calc(966px * var(--scale));margin:auto}
+.edition-sheet .press-preview-wrap{transform:scale(var(--scale));transform-origin:top left}
+.app:not(.preview) .edition-sheet:not(.current){position:absolute;visibility:hidden;pointer-events:none;top:0;left:0;overflow:hidden}
+.preview .edition-sheet{margin-bottom:28px;pointer-events:none}
+.edition-sheet .press-page .running-label{display:flex;gap:3px;justify-content:space-between;line-height:1.15;flex-wrap:wrap;margin:0;padding:0}
+.edition-sheet .press-region h2.continued-heading{font-size:11px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:2px 0}
+.write-next{font-size:8px;font-weight:700;color:#9b1825;text-align:right;line-height:14px}
+.edition-sheet .press-page.writing{height:966px;min-height:966px}
+.edition-sheet .write-add{margin:3px auto}
+.edition-sheet .press-region .story-flow .image-slot{right:auto}
+@media print{
+ @page{size:340mm 530mm;margin:0}
+ html,body,#root,.app,.app main,.app .editor,.app .canvas-area,.app .paper-stage,.app .edition-stack{display:block!important;overflow:visible!important;max-height:none!important;width:100%!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important}
+ .app .edition-stack .edition-sheet,.app:not(.preview) .edition-stack .edition-sheet:not(.current){visibility:visible;position:relative;display:block;width:340mm;height:529.8mm;margin:0;break-inside:avoid;overflow:hidden;print-color-adjust:exact}
+ .edition-sheet+.edition-sheet{break-before:page}
+ .app .paper-stage .edition-sheet .press-preview-wrap{position:absolute;top:0;left:0;zoom:1!important;transform:scale(2.072);margin:0!important}
+ .edition-sheet .press-empty:not(:has(.has-image)){visibility:hidden}
+ .edition-sheet .press-empty .has-image,.edition-sheet .press-empty .has-image img{visibility:visible}
+ .edition-sheet .press-empty .press-placeholder-copy,.edition-sheet .press-empty .press-slot-label,.edition-sheet .press-empty .press-placeholder-heading{visibility:hidden}
+ .edition-sheet .image-slot.has-image{border:1px solid transparent}
+ .edition-sheet .press-page .proper-publication{font-size:19px}
+ .app .page-strip,.app .slot-status,.app .flow-alert,.app .write-settings{display:none!important}
+}
+.press-page .edition-head{flex:none;width:100%;container-type:inline-size}
+.press-page .edition-head img{display:block;width:100%;height:auto;aspect-ratio:1598/531}
+.press-page .edition-head .edition-line{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;color:#123f38;font:600 1.48cqw/1.4 'Noto Sans Devanagari',sans-serif;padding:.3cqw 2cqw;border-bottom:1px solid #164f44}
+.edition-line b{text-align:right}
+.edition-line strong{font-size:2.1cqw;color:#171717}

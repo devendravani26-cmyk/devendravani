@@ -1,0 +1,18 @@
+.blank-canvas,.blank-block{position:relative}
+.blank-canvas .blank-block{position:absolute}
+.blank-block .blank-copy{height:100%;white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden;line-height:1.35;column-gap:10px}
+.writing .blank-block .image-slot{width:100%;height:100%;min-height:0;float:none;margin:0}
+.writing .blank-block:hover .image-slot-actions{visibility:visible}
+.blank-settings .wide{grid-column:1/-1}
+.blank-settings textarea{width:100%;resize:vertical;padding:6px}
+.blank-settings button{background:white;border:1px solid #bed3ca;border-radius:5px;padding:7px;color:#235b48}
+.blank-block .blank-handle{display:none;position:absolute;touch-action:none;background:#245947;color:white;width:21px;height:21px;padding:0;z-index:5;border:0}
+.blank-handle.move{left:0;top:0;cursor:move}
+.blank-handle.resize{right:0;bottom:0;cursor:nwse-resize}
+@media screen{
+.app:not(.preview) .blank-block{outline:1px dashed #b9cbc4}
+.app:not(.preview) .blank-block:is(:hover,.active){outline:1px solid #245947}
+.app:not(.preview) .blank-block:is(:hover,.active) .blank-handle{display:block}
+.app:not(.preview) .blank-copy:empty:before{content:attr(data-kind);color:#87978d;font-size:12px}
+.app:not(.preview) .blank-copy[data-overflow=true]{outline:2px solid #bd3d22}
+}
