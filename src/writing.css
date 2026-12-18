@@ -1,0 +1,31 @@
+.press-preview-wrap .press-page.writing{height:966px;display:block;padding:12px;overflow:visible;background:white}
+.write-head{font-weight:900;font-size:37px;display:flex;align-items:center;justify-content:space-between;border-bottom:5px solid #272977;margin-bottom:7px}
+.write-head small{font-size:10px;color:black}
+.write-row{position:relative;border-bottom:1px solid #777;padding:5px 0}
+.write-layout{display:grid;gap:8px;align-items:stretch;background:#f0f0ef;padding:5px;overflow-wrap:anywhere}
+.write-layout figure{margin:0;position:relative;min-height:112px;display:flex;flex-direction:column;min-width:0}
+.write-layout.right figure{grid-column:2;grid-row:1}
+.write-layout.above figure{height:190px}
+.write-layout figure .image-slot{float:none;flex:1;width:100%;height:auto;margin:0;border:0;min-height:90px}
+.write-layout figure .image-slot img{position:absolute;inset:0}
+.write-layout figcaption{font-size:9px;background:#bf1536;color:white;padding:3px;text-align:center}
+.write-text{min-width:0}
+.write-text h2{margin:3px 0 5px;line-height:1.26;text-wrap:balance;letter-spacing:-.25px}
+.write-copy{font-size:9px;line-height:1.46;column-gap:10px;column-rule:1px solid #ccc;text-align:justify;white-space:pre-line;orphans:2;widows:2}
+.strap{background:#ffe781;text-align:center;font-size:10px;font-weight:700}
+.write-tools,.write-settings{font:11px 'DM Sans',sans-serif;color:#255947;background:#edf6f1;display:flex;gap:6px;align-items:center;padding:4px}
+.write-tools{position:absolute;right:0;top:-23px;z-index:6;visibility:hidden}
+.write-row:hover .write-tools,.write-row.chosen .write-tools{visibility:visible}
+.write-settings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:9px;position:absolute;top:100%;width:100%;z-index:8;box-shadow:0 4px 8px #0002}
+.write-settings label{display:grid;gap:4px}
+.write-settings input,.write-settings select{width:100%;min-width:0;padding:4px;accent-color:#265b49}
+.write-settings .image-slot{height:42px;width:100%;margin:0}
+.write-add{margin:10px auto;display:flex}
+.writing[data-overflow=true] .flow-alert{display:block;color:#a14220}
+.writing .image-resolution,.writing .image-slot-actions{visibility:hidden}
+.writing figure:hover .image-resolution,.writing figure:hover .image-slot-actions{visibility:visible}
+.preview .writing :is(.write-tools,.write-settings,.write-add,.image-slot-actions,.image-resolution){display:none}
+@media print{.writing :is(.write-tools,.write-settings,.write-add,.image-slot-actions,.image-resolution,.flow-alert){display:none!important}.writing{print-color-adjust:exact}}
+.write-tail{grid-column:1/-1}
+.write-layout{position:relative}
+.write-layout .write-copy{word-break:normal;overflow-wrap:anywhere}
